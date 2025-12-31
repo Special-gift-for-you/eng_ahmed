@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1e2e">
+  <title>Special Gift 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+
+<div class="app">
+
+  <!-- Page 1 : Login -->
+  <div class="card login" id="page1">
+    <div class="year-box">2026</div>
+    <div class="tree-emoji">🎄</div>
+    <h1 class="title">Special Gift</h1>
+
+    <input type="password" id="password" placeholder="😍تاريخ السنه الجديده">
+    <button onclick="goNext()">دخول</button>
+
+<div class="icons">🤍 💕 💖  🌟</div>
+  </div>
+
+  <!-- Page 2 : Message -->
+  <div class="card hidden" id="page2">
+    <h2>سنة جديدة… وإحنا مع بعض 🤍</h2>
+
+    <p>
+      السنة الجديدة بدأت وإحنا مع بعض، ثالثة ثانوي قدامنا سنة صعبة، بس وجودنا جنب بعض هيخلي كل حاجة أسهل. كل يوم مذاكرة، امتحانات، ضغوط، هتحسها أخف لما نكون مع بعض ونساعد بعض.
+مفيش حد هيوصل لوحده، وإحنا صحاب، كل واحد فينا يقدر يعتمد على التاني. السنة دي مش بس عن الدراسة، دي عن إننا نثبت لنفسنا قد إيه إحنا قادرين نكمل وننجح.
+أكيد هيكون في تعب ومواقف صعبة، بس أهم حاجة نفضل واقفين مع بعض ونشجع بعض على كل حاجة. السنة دي هتكون سنة تحديات، بس كمان سنة نثبت فيها قد إيه صداقتنا قوية ونوصل لأحلامنا خطوة خطوة.
+</p>
+
+<!-- Friendship Notes -->
+<div class="study-quotes">
+  <p>• الصحبة الحقيقية مش بتتعد… بتتحس</p>
+  <p>• في ناس وجودها أمان</p>
+  <p>• عشرة سنين ولا موقف؟… إحنا عشرة عمر 🤍</p>
+</div>
+
+
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">كمّل</span>
+    </div>
+
+    <button onclick="goNext2()">كملو </button>
+  </div>
+
+  <!-- Page 3 : Final -->
+  <div class="card special-bg hidden" id="page3">
+    <h1 class="name">ديما سوا 🤍</h1>
+
+    <p class="final-message">
+      السنة دي جات، ورحلة ثالثة ثانوي قربت تخلص، وكل واحد فينا عنده حلمه وطموحه. كل واحد فينا هيشتغل ويجتهد، وكل تعب هيتحول لنجاح.
+أكيد الطريق مش سهل، وهنتعب شوية، لكن إحنا مع بعض، وده هيخلي كل حاجة أسهل وأحلى. كل يوم مذاكرة، كل امتحان، كل تحدي هتقربنا خطوة من الحلم اللي كل واحد فينا نفسه يحققه.
+السنة دي مش بس عن الدراسة، دي عن إننا نثبت لنفسنا قد إيه إحنا قادرين ننجح، وإن شلتنا دايمًا سند لبعض. في الآخر، كل واحد فينا هيوصل للكوليج أو المجال اللي نفسه فيه، وهتحسنا اللحظة دي بجد تستاهل كل التعب اللي عملناه.
+يلا نبدأ السنة دي بعزيمة ونشاط، ونخلي كل يوم فيها خطوة للأمام. السنة دي هتكون سنة الإنجازات لكل واحد فينا، وسنة ما تتنسيش أبدًا!
+</p>
+
+
+    <div class="dream-line">
+  الصحبة الحقيقية بتكمّل… وإحنا مكملين سوا 🤍
+</div>
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">آخر حاجة</span>
+    </div>
+
+    <div class="memory-box">
+      <img src="bac.jpeg" alt="memory">
+    </div>
+
+    <button class="fixed-finish" onclick="finish()">إنهاء</button>
+  </div>
+
+</div>
+
+<!-- Final Screen -->
+<div class="overlay hidden" id="finalScreen">
+  <div class="finalBox">
+    <div class="date">Happy New Year🤍</div>
+    <div class="countdown" id="countdown">2026</div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="snowCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
